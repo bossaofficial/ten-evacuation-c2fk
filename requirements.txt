@@ -1,0 +1,27 @@
+# Tested with Python 3.9.13 on Windows 10 (build 10.0.26200), AMD Ryzen 7 5700U.
+# All packages are installable from PyPI.
+
+# --- Optimization / graph algorithms ---
+networkx>=3.0,<4.0           # max_flow with shortest_augmenting_path; network_simplex
+
+# --- Spatial / road-network extraction ---
+osmnx>=1.6                   # OpenStreetMap road graph extraction
+geopandas>=0.13              # vector geometry handling
+shapely>=2.0                 # polygon / linestring geometry primitives
+contextily>=1.4              # basemap tiles (Carto Positron) for plots
+
+# --- Numerics ---
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10                  # used transitively by networkx and geopandas
+
+# --- Plotting / animation ---
+matplotlib>=3.7
+pillow>=10.0                 # PIL backend for matplotlib animations (PillowWriter)
+
+# --- System / environment introspection ---
+psutil>=5.9                  # ram/cpu reporting in the notebook summary cells
+
+# --- Jupyter (only required for running the notebooks) ---
+jupyter>=1.0
+ipykernel>=6.20
