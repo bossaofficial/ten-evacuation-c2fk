@@ -195,7 +195,7 @@ Plain text:
 > redes expandidas en el tiempo con información integrada del
 > simulador Cell2Fire+KITRAL.* Magíster en Gestión de Operaciones,
 > Universidad de Chile, FCFM. Available at:
-> `https://github.com/<your-username>/ten-evacuation-c2fk`
+> `https://github.com/bossaofficial/ten-evacuation-c2fk`
 
 BibTeX:
 
@@ -211,7 +211,7 @@ BibTeX:
   year         = {2026},
   type         = {Tesis de Mag{\'\i}ster},
   address      = {Santiago, Chile},
-  note         = {Code: \url{https://github.com/<your-username>/ten-evacuation-c2fk}}
+  note         = {Code: \url{https://github.com/bossaofficial/ten-evacuation-c2fk}}
 }
 ```
 
