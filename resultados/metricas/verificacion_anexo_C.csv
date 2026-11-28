@@ -1,0 +1,13 @@
+variante,metrica,tesis,reproducido,coincide
+A0_T2,M_oracle,18000,18000.0,True
+A0_T2,M_recurso,0,0.0,True
+A0_T2,M_ciego,0,0.0,True
+A0_T2,T_oracle,38,38.0,True
+A0_T2,T_nominal,89,89.0,True
+A0_T2,t_star,44,44.0,True
+B0_T2,M_oracle,18000,18000.0,True
+B0_T2,M_recurso,18000,18000.0,True
+B0_T2,M_ciego,18000,18000.0,True
+B0_T2,T_oracle,38,38.0,True
+B0_T2,T_nominal,89,89.0,True
+B0_T2,t_star,44,44.0,True

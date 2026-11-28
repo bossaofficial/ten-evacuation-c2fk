@@ -1,0 +1,23 @@
+,"A0 · Horizonte tope, sin Fase 2","A1 · Horizonte mínimo, sin Fase 2",B0 · Horizonte tope + Fase 2,B1 · Horizonte mínimo + Fase 2
+M*_oracle,18000.0,18000.0,18000.0,18000.0
+M*_recurso,9519.0,18000.0,18000.0,18000.0
+M*_ciego,0.0,18000.0,18000.0,18000.0
+M nominal sobre nominal,18000.0,18000.0,18000.0,18000.0
+Recurso: llegados hasta t* (plan original),0.0,10962.0,14692.0,14692.0
+Recurso: llegados tras replanificar en t*,9519.0,7038.0,3308.0,3308.0
+Delta_R = recurso - ciego,9519.0,0.0,0.0,0.0
+Delta_U = oracle - recurso,8481.0,0.0,0.0,0.0
+Varados en ruta (ciego),18000.0,0.0,0.0,0.0
+Bloqueados en origen (ciego),0.0,0.0,0.0,0.0
+T oracle (pasos),38.0,18.0,38.0,18.0
+T nominal (pasos),89.0,18.0,89.0,18.0
+t* (pasos),14.0,14.0,14.0,14.0
+Ciego: a salvo al cambio de viento,0.0,6270.0,11038.0,11038.0
+Ciego: % a salvo al cambio,0.0,34.833333333333336,61.32222222222222,61.32222222222222
+Plan: t50 (paso),86.0,14.0,12.0,12.0
+Plan: t90 (paso),89.0,17.0,16.0,16.0
+Plan: arribo promedio (min),340.91333333333336,52.913333333333334,46.82977777777778,46.82977777777778
+Plan: último arribo (paso),89.0,17.0,17.0,17.0
+Plan: M_Sigma (veh x tramo),188000.0,188000.0,188000.0,188000.0
+Plan: W_Sigma (veh x paso de espera),1346110.0,50110.0,22734.0,22734.0
+Tiempo de computo (s),519.8595094680786,296.9666645526886,483.2661714553833,285.4015214443207

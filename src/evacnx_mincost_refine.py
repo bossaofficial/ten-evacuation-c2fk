@@ -234,6 +234,7 @@ class UsedSets:
     used_sources: Dict[int, int]  # orig_source -> evacuated amount
     used_sinks: Set[int]          # orig sink nodes that received evac
     total_evacuated: int
+    used_source_nodes: Optional[Dict[Any, int]] = None  # nodo de la red -> oferta (anclaje exacto)
 
 
 def extract_used_sets_from_solution(ten: nx.DiGraph, flow_dict: Dict) -> UsedSets:
@@ -246,12 +247,14 @@ def extract_used_sets_from_solution(ten: nx.DiGraph, flow_dict: Dict) -> UsedSet
 
     # sources = edges out of super source with positive flow
     used_sources: Dict[int, int] = {}
+    used_source_nodes: Dict[Any, int] = {}
     if s in flow_dict:
         for v, f in flow_dict[s].items():
             if f and f > 0:
                 orig_v, lvl_v = node_orig_time(ten, v)
                 if orig_v is not None and orig_v >= 0:
-                    used_sources[orig_v] = int(round(f))
+                    used_sources[orig_v] = used_sources.get(orig_v, 0) + int(round(f))
+                    used_source_nodes[v] = used_source_nodes.get(v, 0) + int(round(f))
                     used_orig.add(orig_v)
 
     # sinks = edges into super sink with positive flow
@@ -292,6 +295,7 @@ def extract_used_sets_from_solution(ten: nx.DiGraph, flow_dict: Dict) -> UsedSet
         used_sources=used_sources,
         used_sinks=used_sinks,
         total_evacuated=total_evacuated,
+        used_source_nodes=used_source_nodes,
     )
 
 
@@ -343,6 +347,7 @@ def build_cost_network(
     weights: Optional[CostWeights] = None,
     super_sink_id: Any = 'SNK',
     verbose: bool = False,
+    source_nodes: Optional[Dict[Any, int]] = None,
 ) -> nx.DiGraph:
     """Build a min-cost flow network from the used-node WTEN.
 
@@ -374,15 +379,24 @@ def build_cost_network(
             continue
         idx[(orig, lvl)] = n
 
-    # locate each source at time 0
+    # Anclaje de la oferta. Preferente: en los nodos exactos que alimenta la super-fuente
+    # (necesario en la red parcial de replanificacion, cuya oferta esta en la capa t*).
+    # Si no se entregan, se usa la capa t = 0 de cada origen (comportamiento original).
+    if source_nodes:
+        source_nodes = {n: int(a) for n, a in source_nodes.items() if n in ten_used.nodes and int(a) > 0}
     source_nodes_t0: Dict[int, Any] = {}
-    for orig, amt in used_sources.items():
-        n0 = idx.get((orig, 0))
-        if n0 is None:
-            raise ValueError(f"Used source {orig} has no WTEN node at time 0 (maybe removed?).")
-        source_nodes_t0[orig] = n0
-
-    total_evacuated = int(sum(int(v) for v in used_sources.values()))
+    if not source_nodes:
+        for orig, amt in used_sources.items():
+            n0 = idx.get((orig, 0))
+            if n0 is None:
+                lvls = [l for (o, l) in idx if o == orig]
+                if not lvls:
+                    raise ValueError(f"Used source {orig} has no WTEN node in any time layer.")
+                n0 = idx[(orig, min(lvls))]
+            source_nodes_t0[orig] = n0
+        total_evacuated = int(sum(int(v) for v in used_sources.values()))
+    else:
+        total_evacuated = int(sum(source_nodes.values()))
 
     # build new digraph with min-cost attributes expected by network_simplex
     H = nx.DiGraph()
@@ -397,8 +411,12 @@ def build_cost_network(
     H.nodes[super_sink_id]['demand'] = total_evacuated
 
     # set source demands (negative = supply)
-    for orig, n0 in source_nodes_t0.items():
-        H.nodes[n0]['demand'] -= int(used_sources[orig])
+    if source_nodes:
+        for n0, amt in source_nodes.items():
+            H.nodes[n0]['demand'] -= int(amt)
+    else:
+        for orig, n0 in source_nodes_t0.items():
+            H.nodes[n0]['demand'] -= int(used_sources[orig])
 
     # identify sink time-nodes in used WTEN
     sink_time_nodes: List[Any] = []
@@ -588,6 +606,7 @@ def refine_solution_to_min_cost(
         used_sinks=used.used_sinks,
         weights=weights,
         verbose=verbose,
+        source_nodes=used.used_source_nodes,
     )
     cost, flow = solve_min_cost(cost_graph, verbose=verbose)
     return used, ten_used, cost_graph, cost, flow

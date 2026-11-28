@@ -253,6 +253,53 @@ def evaluate_blind(flow_dict_nom, ten_real_s_t, verbose=False):
     return eff_in[sink_nom]
 
 
+def blind_arrival_profile(flow_dict_nom, ten_real_s_t, G):
+    """
+    Same rigid propagation as `evaluate_blind`, but returns the REALIZED
+    arrivals at the destination nodes per time step: {t: flow}.
+
+    An arrival at step t is flow that traverses, under beta_real, a movement
+    arc ending at a copy (d, t) of a destination node d.
+    """
+    n_orig = len(G.nodes)
+    dest = {n for n, d in G.nodes(data=True) if d.get("sup_dem", 0) < 0}
+    sink_nom = max(flow_dict_nom.keys())
+    eff_in = defaultdict(float)
+    for u, val in _detect_supply_seed(flow_dict_nom).items():
+        eff_in[u] = val
+    arrivals = defaultdict(float)
+
+    def _split(node):
+        try:
+            k = int(node) - 1
+        except (TypeError, ValueError):
+            return None, None
+        return k // n_orig, k % n_orig
+
+    for u in nx.topological_sort(ten_real_s_t):
+        if u not in flow_dict_nom:
+            continue
+        planned_out = flow_dict_nom[u]
+        tot = sum(planned_out.values())
+        if tot <= 0 or eff_in[u] <= 0:
+            continue
+        scale = min(1.0, eff_in[u] / tot)
+        _, o_u = _split(u) if u not in (0, sink_nom) else (None, None)
+        for v, f_nom in planned_out.items():
+            if f_nom <= 0:
+                continue
+            if v == sink_nom:
+                eff_in[sink_nom] += f_nom * scale
+                continue
+            if ten_real_s_t.has_edge(u, v):
+                f_eff = min(f_nom * scale, ten_real_s_t[u][v].get("upper", float("inf")))
+                eff_in[v] += f_eff
+                t_v, o_v = _split(v)
+                if o_v in dest and o_u is not None and o_u != o_v:
+                    arrivals[int(t_v)] += f_eff
+    return dict(arrivals)
+
+
 def evaluate_blind_with_breakdown(flow_dict_nom, ten_real_s_t, G, verbose=False):
     """
     Variant of `evaluate_blind` that also reports a loss breakdown.
@@ -473,7 +520,9 @@ def recourse_experiment(G, pop, grids_nom, grids_real,
                         time_int_len=1, step_size=1, lb_percent=0.2,
                         safe_est=True, verbose=False,
                         refine_min_cost=False,
-                        refine_weights=None):
+                        refine_weights=None,
+                        min_horizon=False,
+                        t_star_override=None):
     """
     Run the three planning policies for a single (nominal, real) pair.
 
@@ -498,6 +547,11 @@ def recourse_experiment(G, pop, grids_nom, grids_real,
         which is what would be deployed operationally.
     refine_weights : evacnx_mincost_refine.CostWeights, optional
         Weights for the min-cost refinement; defaults are used if None.
+    min_horizon : bool, default False
+        Forwarded to `det_num_int`: if the full population cannot be
+        evacuated, keep the smallest horizon T that reaches the maximum flow.
+    t_star_override : int, optional
+        Fixed checkpoint (in steps). If None, t* = round(t_star_frac * T_nominal).
 
     Returns
     -------
@@ -513,6 +567,7 @@ def recourse_experiment(G, pop, grids_nom, grids_real,
         G, pop, grid_fire_polygons=grids_real,
         time_int_len=time_int_len, step_size=step_size,
         lb_percent=lb_percent, safe_est=safe_est, verbose=verbose,
+        min_horizon=min_horizon,
     )
 
     # --- Mode B: Nominal. Plan with beta_nom. ---
@@ -523,10 +578,12 @@ def recourse_experiment(G, pop, grids_nom, grids_real,
         G, pop, grid_fire_polygons=grids_nom,
         time_int_len=time_int_len, step_size=step_size,
         lb_percent=lb_percent, safe_est=safe_est, verbose=verbose,
+        min_horizon=min_horizon,
     )
 
     # Checkpoint instant (integer steps).
-    t_star = max(1, int(round(t_star_frac * T_nominal)))
+    t_star = (t_star_override if t_star_override is not None
+              else max(1, int(round(t_star_frac * T_nominal))))
 
     # --- Mode C: Build the TEN under beta_real (used for blind and recurso). ---
     if verbose:
@@ -541,6 +598,19 @@ def recourse_experiment(G, pop, grids_nom, grids_real,
     )
     ten_real_s_t = add_s_t(G, ten_real, T_nominal,
                            removed_nodes_mat=rmvd_real, verbose=verbose)
+
+    # Si hay Fase 2, el plan nominal que se ejecuta es el refinado; el recurso
+    # hereda en t* las posiciones de ESE plan (no las del plan de Fase 1 sin refinar).
+    flow_nominal_used = flow_nominal
+    if refine_min_cost:
+        import evacnx_mincost_refine as _mcr
+        weights = refine_weights if refine_weights is not None else _mcr.CostWeights()
+        sink_n_orig = max(flow_nominal.keys())
+        _, _, _, cost_n, flow_n_ref = _mcr.refine_solution_to_min_cost(
+            ten_nominal_processed, flow_nominal, weights=weights, verbose=verbose,
+        )
+        flow_nominal_ref = _translate_sink_in_flow(flow_n_ref, 'SNK', sink_n_orig)
+        flow_nominal_used = flow_nominal_ref
 
     # --- Mode D: Recurso. Replan at t_star using beta_real from t_star on. ---
     # The truncated TEN inherits supply/demand from the nominal max-flow plan.
@@ -559,43 +629,37 @@ def recourse_experiment(G, pop, grids_nom, grids_real,
         fire_time_int=t_star,
         T=T_nominal,
         grid_fire_polygons_real=grids_real,
-        flow_dict=flow_nominal,
+        flow_dict=flow_nominal_used,
         time_int_size=time_int_len,
         verbose=verbose,
     )
 
     # --- Optional Phase 2 (min-cost refinement) on each plan. ---
     flow_oracle_used = flow_oracle
-    flow_nominal_used = flow_nominal
     flow_recurso_part_used = flow_recurso_part
     refined_artifacts = {}
 
     if refine_min_cost:
         if verbose:
             print("[refine] running Phase 2 min-cost on the three plans ...")
-        import evacnx_mincost_refine as _mcr
-        weights = refine_weights if refine_weights is not None else _mcr.CostWeights()
-
         sink_o_orig = max(flow_oracle.keys())
         _, _, _, cost_o, flow_o_ref = _mcr.refine_solution_to_min_cost(
             ten_oracle_processed, flow_oracle, weights=weights, verbose=verbose,
         )
         flow_oracle_ref = _translate_sink_in_flow(flow_o_ref, 'SNK', sink_o_orig)
 
-        sink_n_orig = max(flow_nominal.keys())
-        _, _, _, cost_n, flow_n_ref = _mcr.refine_solution_to_min_cost(
-            ten_nominal_processed, flow_nominal, weights=weights, verbose=verbose,
-        )
-        flow_nominal_ref = _translate_sink_in_flow(flow_n_ref, 'SNK', sink_n_orig)
-
         sink_r_orig = max(flow_recurso_part.keys())
-        _, _, _, cost_r, flow_r_ref = _mcr.refine_solution_to_min_cost(
-            part_ten_s_t, flow_recurso_part, weights=weights, verbose=verbose,
-        )
-        flow_recurso_part_ref = _translate_sink_in_flow(flow_r_ref, 'SNK', sink_r_orig)
+        try:
+            _, _, _, cost_r, flow_r_ref = _mcr.refine_solution_to_min_cost(
+                part_ten_s_t, flow_recurso_part, weights=weights, verbose=verbose,
+            )
+            flow_recurso_part_ref = _translate_sink_in_flow(flow_r_ref, 'SNK', sink_r_orig)
+        except ValueError as _e:
+            # p.ej. sin flujo despues de t* (nada que replanificar): se usa el plan sin refinar
+            print(f"[refine] parte post-t* sin refinar: {_e}")
+            cost_r, flow_recurso_part_ref = None, flow_recurso_part
 
         flow_oracle_used = flow_oracle_ref
-        flow_nominal_used = flow_nominal_ref
         flow_recurso_part_used = flow_recurso_part_ref
 
         refined_artifacts = {
@@ -635,7 +699,14 @@ def recourse_experiment(G, pop, grids_nom, grids_real,
     else:
         M_oracle_eff = M_oracle
 
+    # Realized arrivals of the blind plan under beta_real, per step.
+    try:
+        arribos_ciego_real = blind_arrival_profile(flow_nominal_used, ten_real_s_t, G)
+    except Exception as _e:  # never break the experiment because of a diagnostic
+        arribos_ciego_real = {"error": str(_e)}
+
     result = {
+        "arribos_ciego_real": arribos_ciego_real,
         "M_oracle": M_oracle_eff,
         "M_nominal_on_nominal": M_nominal,
         "M_recurso": M_recurso_total,
@@ -667,7 +738,7 @@ def _evaluate_blind_prefix(flow_dict_nom, ten_real_s_t, t_star_steps,
 
     A flow contribution counts toward the pre-checkpoint volume if and
     only if it enters the super-sink from a TEN node with time index
-    `t_u <= t_star_steps`.
+    `t_u < t_star_steps` (lo que llega en t* lo cuenta la red parcial).
     """
     n_orig = len(G.nodes)
     sink_nom = max(flow_dict_nom.keys())
@@ -706,7 +777,9 @@ def _evaluate_blind_prefix(flow_dict_nom, ten_real_s_t, t_star_steps,
         if u == 0 or u == sink_nom:
             continue
         t_u = (u - 1) // n_orig
-        if t_u <= t_star_steps:
+        # Estrictamente antes de t*. Lo que llega al refugio justo en la capa t*
+        # se hereda como oferta en la red parcial y lo cuenta la replanificacion.
+        if t_u < t_star_steps:
             planned_out_u = flow_dict_nom[u]
             total_out_u = sum(planned_out_u.values())
             scale_u = (min(1.0, eff_in[u] / total_out_u)

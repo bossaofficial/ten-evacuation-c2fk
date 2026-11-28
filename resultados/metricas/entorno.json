@@ -1,0 +1,14 @@
+{
+ "python": "3.9.13",
+ "so": "Windows 10",
+ "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+ "nucleos": 16,
+ "ram_GB": 15.9,
+ "networkx": "2.8.4",
+ "osmnx": "2.0.1",
+ "geopandas": "1.0.1",
+ "shapely": "2.0.6",
+ "numpy": "1.24.4",
+ "pandas": "2.2.3",
+ "matplotlib": "3.5.2"
+}

@@ -1,0 +1,595 @@
+variante,escenario,T,M_star,T_final,criterio_parada
+A0,oracle,16,15865.0,38,refugios alcanzados por el fuego
+A0,oracle,17,17038.0,38,refugios alcanzados por el fuego
+A0,oracle,18,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,19,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,20,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,21,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,22,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,23,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,24,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,25,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,26,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,27,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,28,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,29,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,30,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,31,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,32,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,33,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,34,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,35,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,36,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,37,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,38,18000.0,38,refugios alcanzados por el fuego
+A0,oracle,38,18000.0,38,refugios alcanzados por el fuego
+A0,nominal,16,15865.0,89,horizonte tope (90)
+A0,nominal,17,17038.0,89,horizonte tope (90)
+A0,nominal,18,18000.0,89,horizonte tope (90)
+A0,nominal,19,18000.0,89,horizonte tope (90)
+A0,nominal,20,18000.0,89,horizonte tope (90)
+A0,nominal,21,18000.0,89,horizonte tope (90)
+A0,nominal,22,18000.0,89,horizonte tope (90)
+A0,nominal,23,18000.0,89,horizonte tope (90)
+A0,nominal,24,18000.0,89,horizonte tope (90)
+A0,nominal,25,18000.0,89,horizonte tope (90)
+A0,nominal,26,18000.0,89,horizonte tope (90)
+A0,nominal,27,18000.0,89,horizonte tope (90)
+A0,nominal,28,18000.0,89,horizonte tope (90)
+A0,nominal,29,18000.0,89,horizonte tope (90)
+A0,nominal,30,18000.0,89,horizonte tope (90)
+A0,nominal,31,18000.0,89,horizonte tope (90)
+A0,nominal,32,18000.0,89,horizonte tope (90)
+A0,nominal,33,18000.0,89,horizonte tope (90)
+A0,nominal,34,18000.0,89,horizonte tope (90)
+A0,nominal,35,18000.0,89,horizonte tope (90)
+A0,nominal,36,18000.0,89,horizonte tope (90)
+A0,nominal,37,18000.0,89,horizonte tope (90)
+A0,nominal,38,18000.0,89,horizonte tope (90)
+A0,nominal,39,18000.0,89,horizonte tope (90)
+A0,nominal,40,18000.0,89,horizonte tope (90)
+A0,nominal,41,18000.0,89,horizonte tope (90)
+A0,nominal,42,18000.0,89,horizonte tope (90)
+A0,nominal,43,18000.0,89,horizonte tope (90)
+A0,nominal,44,18000.0,89,horizonte tope (90)
+A0,nominal,45,18000.0,89,horizonte tope (90)
+A0,nominal,46,18000.0,89,horizonte tope (90)
+A0,nominal,47,18000.0,89,horizonte tope (90)
+A0,nominal,48,18000.0,89,horizonte tope (90)
+A0,nominal,49,18000.0,89,horizonte tope (90)
+A0,nominal,50,18000.0,89,horizonte tope (90)
+A0,nominal,51,18000.0,89,horizonte tope (90)
+A0,nominal,52,18000.0,89,horizonte tope (90)
+A0,nominal,53,18000.0,89,horizonte tope (90)
+A0,nominal,54,18000.0,89,horizonte tope (90)
+A0,nominal,55,18000.0,89,horizonte tope (90)
+A0,nominal,56,18000.0,89,horizonte tope (90)
+A0,nominal,57,18000.0,89,horizonte tope (90)
+A0,nominal,58,18000.0,89,horizonte tope (90)
+A0,nominal,59,18000.0,89,horizonte tope (90)
+A0,nominal,60,18000.0,89,horizonte tope (90)
+A0,nominal,61,18000.0,89,horizonte tope (90)
+A0,nominal,62,18000.0,89,horizonte tope (90)
+A0,nominal,63,18000.0,89,horizonte tope (90)
+A0,nominal,64,18000.0,89,horizonte tope (90)
+A0,nominal,65,18000.0,89,horizonte tope (90)
+A0,nominal,66,18000.0,89,horizonte tope (90)
+A0,nominal,67,18000.0,89,horizonte tope (90)
+A0,nominal,68,18000.0,89,horizonte tope (90)
+A0,nominal,69,18000.0,89,horizonte tope (90)
+A0,nominal,70,18000.0,89,horizonte tope (90)
+A0,nominal,71,18000.0,89,horizonte tope (90)
+A0,nominal,72,18000.0,89,horizonte tope (90)
+A0,nominal,73,18000.0,89,horizonte tope (90)
+A0,nominal,74,18000.0,89,horizonte tope (90)
+A0,nominal,75,18000.0,89,horizonte tope (90)
+A0,nominal,76,18000.0,89,horizonte tope (90)
+A0,nominal,77,18000.0,89,horizonte tope (90)
+A0,nominal,78,18000.0,89,horizonte tope (90)
+A0,nominal,79,18000.0,89,horizonte tope (90)
+A0,nominal,80,18000.0,89,horizonte tope (90)
+A0,nominal,81,18000.0,89,horizonte tope (90)
+A0,nominal,82,18000.0,89,horizonte tope (90)
+A0,nominal,83,18000.0,89,horizonte tope (90)
+A0,nominal,84,18000.0,89,horizonte tope (90)
+A0,nominal,85,18000.0,89,horizonte tope (90)
+A0,nominal,86,18000.0,89,horizonte tope (90)
+A0,nominal,87,18000.0,89,horizonte tope (90)
+A0,nominal,88,18000.0,89,horizonte tope (90)
+A0,nominal,89,18000.0,89,horizonte tope (90)
+A0,nominal,90,18000.0,89,horizonte tope (90)
+A1,oracle,16,15865.0,18,refugios alcanzados por el fuego
+A1,oracle,17,17038.0,18,refugios alcanzados por el fuego
+A1,oracle,18,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,19,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,20,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,21,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,22,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,23,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,24,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,25,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,26,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,27,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,28,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,29,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,30,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,31,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,32,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,33,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,34,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,35,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,36,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,37,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,38,18000.0,18,refugios alcanzados por el fuego
+A1,oracle,38,18000.0,18,refugios alcanzados por el fuego
+A1,nominal,16,15865.0,18,horizonte tope (90)
+A1,nominal,17,17038.0,18,horizonte tope (90)
+A1,nominal,18,18000.0,18,horizonte tope (90)
+A1,nominal,19,18000.0,18,horizonte tope (90)
+A1,nominal,20,18000.0,18,horizonte tope (90)
+A1,nominal,21,18000.0,18,horizonte tope (90)
+A1,nominal,22,18000.0,18,horizonte tope (90)
+A1,nominal,23,18000.0,18,horizonte tope (90)
+A1,nominal,24,18000.0,18,horizonte tope (90)
+A1,nominal,25,18000.0,18,horizonte tope (90)
+A1,nominal,26,18000.0,18,horizonte tope (90)
+A1,nominal,27,18000.0,18,horizonte tope (90)
+A1,nominal,28,18000.0,18,horizonte tope (90)
+A1,nominal,29,18000.0,18,horizonte tope (90)
+A1,nominal,30,18000.0,18,horizonte tope (90)
+A1,nominal,31,18000.0,18,horizonte tope (90)
+A1,nominal,32,18000.0,18,horizonte tope (90)
+A1,nominal,33,18000.0,18,horizonte tope (90)
+A1,nominal,34,18000.0,18,horizonte tope (90)
+A1,nominal,35,18000.0,18,horizonte tope (90)
+A1,nominal,36,18000.0,18,horizonte tope (90)
+A1,nominal,37,18000.0,18,horizonte tope (90)
+A1,nominal,38,18000.0,18,horizonte tope (90)
+A1,nominal,39,18000.0,18,horizonte tope (90)
+A1,nominal,40,18000.0,18,horizonte tope (90)
+A1,nominal,41,18000.0,18,horizonte tope (90)
+A1,nominal,42,18000.0,18,horizonte tope (90)
+A1,nominal,43,18000.0,18,horizonte tope (90)
+A1,nominal,44,18000.0,18,horizonte tope (90)
+A1,nominal,45,18000.0,18,horizonte tope (90)
+A1,nominal,46,18000.0,18,horizonte tope (90)
+A1,nominal,47,18000.0,18,horizonte tope (90)
+A1,nominal,48,18000.0,18,horizonte tope (90)
+A1,nominal,49,18000.0,18,horizonte tope (90)
+A1,nominal,50,18000.0,18,horizonte tope (90)
+A1,nominal,51,18000.0,18,horizonte tope (90)
+A1,nominal,52,18000.0,18,horizonte tope (90)
+A1,nominal,53,18000.0,18,horizonte tope (90)
+A1,nominal,54,18000.0,18,horizonte tope (90)
+A1,nominal,55,18000.0,18,horizonte tope (90)
+A1,nominal,56,18000.0,18,horizonte tope (90)
+A1,nominal,57,18000.0,18,horizonte tope (90)
+A1,nominal,58,18000.0,18,horizonte tope (90)
+A1,nominal,59,18000.0,18,horizonte tope (90)
+A1,nominal,60,18000.0,18,horizonte tope (90)
+A1,nominal,61,18000.0,18,horizonte tope (90)
+A1,nominal,62,18000.0,18,horizonte tope (90)
+A1,nominal,63,18000.0,18,horizonte tope (90)
+A1,nominal,64,18000.0,18,horizonte tope (90)
+A1,nominal,65,18000.0,18,horizonte tope (90)
+A1,nominal,66,18000.0,18,horizonte tope (90)
+A1,nominal,67,18000.0,18,horizonte tope (90)
+A1,nominal,68,18000.0,18,horizonte tope (90)
+A1,nominal,69,18000.0,18,horizonte tope (90)
+A1,nominal,70,18000.0,18,horizonte tope (90)
+A1,nominal,71,18000.0,18,horizonte tope (90)
+A1,nominal,72,18000.0,18,horizonte tope (90)
+A1,nominal,73,18000.0,18,horizonte tope (90)
+A1,nominal,74,18000.0,18,horizonte tope (90)
+A1,nominal,75,18000.0,18,horizonte tope (90)
+A1,nominal,76,18000.0,18,horizonte tope (90)
+A1,nominal,77,18000.0,18,horizonte tope (90)
+A1,nominal,78,18000.0,18,horizonte tope (90)
+A1,nominal,79,18000.0,18,horizonte tope (90)
+A1,nominal,80,18000.0,18,horizonte tope (90)
+A1,nominal,81,18000.0,18,horizonte tope (90)
+A1,nominal,82,18000.0,18,horizonte tope (90)
+A1,nominal,83,18000.0,18,horizonte tope (90)
+A1,nominal,84,18000.0,18,horizonte tope (90)
+A1,nominal,85,18000.0,18,horizonte tope (90)
+A1,nominal,86,18000.0,18,horizonte tope (90)
+A1,nominal,87,18000.0,18,horizonte tope (90)
+A1,nominal,88,18000.0,18,horizonte tope (90)
+A1,nominal,89,18000.0,18,horizonte tope (90)
+A1,nominal,90,18000.0,18,horizonte tope (90)
+B0,oracle,16,15865.0,38,refugios alcanzados por el fuego
+B0,oracle,17,17038.0,38,refugios alcanzados por el fuego
+B0,oracle,18,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,19,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,20,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,21,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,22,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,23,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,24,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,25,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,26,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,27,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,28,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,29,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,30,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,31,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,32,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,33,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,34,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,35,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,36,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,37,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,38,18000.0,38,refugios alcanzados por el fuego
+B0,oracle,38,18000.0,38,refugios alcanzados por el fuego
+B0,nominal,16,15865.0,89,horizonte tope (90)
+B0,nominal,17,17038.0,89,horizonte tope (90)
+B0,nominal,18,18000.0,89,horizonte tope (90)
+B0,nominal,19,18000.0,89,horizonte tope (90)
+B0,nominal,20,18000.0,89,horizonte tope (90)
+B0,nominal,21,18000.0,89,horizonte tope (90)
+B0,nominal,22,18000.0,89,horizonte tope (90)
+B0,nominal,23,18000.0,89,horizonte tope (90)
+B0,nominal,24,18000.0,89,horizonte tope (90)
+B0,nominal,25,18000.0,89,horizonte tope (90)
+B0,nominal,26,18000.0,89,horizonte tope (90)
+B0,nominal,27,18000.0,89,horizonte tope (90)
+B0,nominal,28,18000.0,89,horizonte tope (90)
+B0,nominal,29,18000.0,89,horizonte tope (90)
+B0,nominal,30,18000.0,89,horizonte tope (90)
+B0,nominal,31,18000.0,89,horizonte tope (90)
+B0,nominal,32,18000.0,89,horizonte tope (90)
+B0,nominal,33,18000.0,89,horizonte tope (90)
+B0,nominal,34,18000.0,89,horizonte tope (90)
+B0,nominal,35,18000.0,89,horizonte tope (90)
+B0,nominal,36,18000.0,89,horizonte tope (90)
+B0,nominal,37,18000.0,89,horizonte tope (90)
+B0,nominal,38,18000.0,89,horizonte tope (90)
+B0,nominal,39,18000.0,89,horizonte tope (90)
+B0,nominal,40,18000.0,89,horizonte tope (90)
+B0,nominal,41,18000.0,89,horizonte tope (90)
+B0,nominal,42,18000.0,89,horizonte tope (90)
+B0,nominal,43,18000.0,89,horizonte tope (90)
+B0,nominal,44,18000.0,89,horizonte tope (90)
+B0,nominal,45,18000.0,89,horizonte tope (90)
+B0,nominal,46,18000.0,89,horizonte tope (90)
+B0,nominal,47,18000.0,89,horizonte tope (90)
+B0,nominal,48,18000.0,89,horizonte tope (90)
+B0,nominal,49,18000.0,89,horizonte tope (90)
+B0,nominal,50,18000.0,89,horizonte tope (90)
+B0,nominal,51,18000.0,89,horizonte tope (90)
+B0,nominal,52,18000.0,89,horizonte tope (90)
+B0,nominal,53,18000.0,89,horizonte tope (90)
+B0,nominal,54,18000.0,89,horizonte tope (90)
+B0,nominal,55,18000.0,89,horizonte tope (90)
+B0,nominal,56,18000.0,89,horizonte tope (90)
+B0,nominal,57,18000.0,89,horizonte tope (90)
+B0,nominal,58,18000.0,89,horizonte tope (90)
+B0,nominal,59,18000.0,89,horizonte tope (90)
+B0,nominal,60,18000.0,89,horizonte tope (90)
+B0,nominal,61,18000.0,89,horizonte tope (90)
+B0,nominal,62,18000.0,89,horizonte tope (90)
+B0,nominal,63,18000.0,89,horizonte tope (90)
+B0,nominal,64,18000.0,89,horizonte tope (90)
+B0,nominal,65,18000.0,89,horizonte tope (90)
+B0,nominal,66,18000.0,89,horizonte tope (90)
+B0,nominal,67,18000.0,89,horizonte tope (90)
+B0,nominal,68,18000.0,89,horizonte tope (90)
+B0,nominal,69,18000.0,89,horizonte tope (90)
+B0,nominal,70,18000.0,89,horizonte tope (90)
+B0,nominal,71,18000.0,89,horizonte tope (90)
+B0,nominal,72,18000.0,89,horizonte tope (90)
+B0,nominal,73,18000.0,89,horizonte tope (90)
+B0,nominal,74,18000.0,89,horizonte tope (90)
+B0,nominal,75,18000.0,89,horizonte tope (90)
+B0,nominal,76,18000.0,89,horizonte tope (90)
+B0,nominal,77,18000.0,89,horizonte tope (90)
+B0,nominal,78,18000.0,89,horizonte tope (90)
+B0,nominal,79,18000.0,89,horizonte tope (90)
+B0,nominal,80,18000.0,89,horizonte tope (90)
+B0,nominal,81,18000.0,89,horizonte tope (90)
+B0,nominal,82,18000.0,89,horizonte tope (90)
+B0,nominal,83,18000.0,89,horizonte tope (90)
+B0,nominal,84,18000.0,89,horizonte tope (90)
+B0,nominal,85,18000.0,89,horizonte tope (90)
+B0,nominal,86,18000.0,89,horizonte tope (90)
+B0,nominal,87,18000.0,89,horizonte tope (90)
+B0,nominal,88,18000.0,89,horizonte tope (90)
+B0,nominal,89,18000.0,89,horizonte tope (90)
+B0,nominal,90,18000.0,89,horizonte tope (90)
+B1,oracle,16,15865.0,18,refugios alcanzados por el fuego
+B1,oracle,17,17038.0,18,refugios alcanzados por el fuego
+B1,oracle,18,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,19,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,20,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,21,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,22,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,23,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,24,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,25,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,26,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,27,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,28,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,29,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,30,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,31,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,32,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,33,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,34,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,35,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,36,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,37,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,38,18000.0,18,refugios alcanzados por el fuego
+B1,oracle,38,18000.0,18,refugios alcanzados por el fuego
+B1,nominal,16,15865.0,18,horizonte tope (90)
+B1,nominal,17,17038.0,18,horizonte tope (90)
+B1,nominal,18,18000.0,18,horizonte tope (90)
+B1,nominal,19,18000.0,18,horizonte tope (90)
+B1,nominal,20,18000.0,18,horizonte tope (90)
+B1,nominal,21,18000.0,18,horizonte tope (90)
+B1,nominal,22,18000.0,18,horizonte tope (90)
+B1,nominal,23,18000.0,18,horizonte tope (90)
+B1,nominal,24,18000.0,18,horizonte tope (90)
+B1,nominal,25,18000.0,18,horizonte tope (90)
+B1,nominal,26,18000.0,18,horizonte tope (90)
+B1,nominal,27,18000.0,18,horizonte tope (90)
+B1,nominal,28,18000.0,18,horizonte tope (90)
+B1,nominal,29,18000.0,18,horizonte tope (90)
+B1,nominal,30,18000.0,18,horizonte tope (90)
+B1,nominal,31,18000.0,18,horizonte tope (90)
+B1,nominal,32,18000.0,18,horizonte tope (90)
+B1,nominal,33,18000.0,18,horizonte tope (90)
+B1,nominal,34,18000.0,18,horizonte tope (90)
+B1,nominal,35,18000.0,18,horizonte tope (90)
+B1,nominal,36,18000.0,18,horizonte tope (90)
+B1,nominal,37,18000.0,18,horizonte tope (90)
+B1,nominal,38,18000.0,18,horizonte tope (90)
+B1,nominal,39,18000.0,18,horizonte tope (90)
+B1,nominal,40,18000.0,18,horizonte tope (90)
+B1,nominal,41,18000.0,18,horizonte tope (90)
+B1,nominal,42,18000.0,18,horizonte tope (90)
+B1,nominal,43,18000.0,18,horizonte tope (90)
+B1,nominal,44,18000.0,18,horizonte tope (90)
+B1,nominal,45,18000.0,18,horizonte tope (90)
+B1,nominal,46,18000.0,18,horizonte tope (90)
+B1,nominal,47,18000.0,18,horizonte tope (90)
+B1,nominal,48,18000.0,18,horizonte tope (90)
+B1,nominal,49,18000.0,18,horizonte tope (90)
+B1,nominal,50,18000.0,18,horizonte tope (90)
+B1,nominal,51,18000.0,18,horizonte tope (90)
+B1,nominal,52,18000.0,18,horizonte tope (90)
+B1,nominal,53,18000.0,18,horizonte tope (90)
+B1,nominal,54,18000.0,18,horizonte tope (90)
+B1,nominal,55,18000.0,18,horizonte tope (90)
+B1,nominal,56,18000.0,18,horizonte tope (90)
+B1,nominal,57,18000.0,18,horizonte tope (90)
+B1,nominal,58,18000.0,18,horizonte tope (90)
+B1,nominal,59,18000.0,18,horizonte tope (90)
+B1,nominal,60,18000.0,18,horizonte tope (90)
+B1,nominal,61,18000.0,18,horizonte tope (90)
+B1,nominal,62,18000.0,18,horizonte tope (90)
+B1,nominal,63,18000.0,18,horizonte tope (90)
+B1,nominal,64,18000.0,18,horizonte tope (90)
+B1,nominal,65,18000.0,18,horizonte tope (90)
+B1,nominal,66,18000.0,18,horizonte tope (90)
+B1,nominal,67,18000.0,18,horizonte tope (90)
+B1,nominal,68,18000.0,18,horizonte tope (90)
+B1,nominal,69,18000.0,18,horizonte tope (90)
+B1,nominal,70,18000.0,18,horizonte tope (90)
+B1,nominal,71,18000.0,18,horizonte tope (90)
+B1,nominal,72,18000.0,18,horizonte tope (90)
+B1,nominal,73,18000.0,18,horizonte tope (90)
+B1,nominal,74,18000.0,18,horizonte tope (90)
+B1,nominal,75,18000.0,18,horizonte tope (90)
+B1,nominal,76,18000.0,18,horizonte tope (90)
+B1,nominal,77,18000.0,18,horizonte tope (90)
+B1,nominal,78,18000.0,18,horizonte tope (90)
+B1,nominal,79,18000.0,18,horizonte tope (90)
+B1,nominal,80,18000.0,18,horizonte tope (90)
+B1,nominal,81,18000.0,18,horizonte tope (90)
+B1,nominal,82,18000.0,18,horizonte tope (90)
+B1,nominal,83,18000.0,18,horizonte tope (90)
+B1,nominal,84,18000.0,18,horizonte tope (90)
+B1,nominal,85,18000.0,18,horizonte tope (90)
+B1,nominal,86,18000.0,18,horizonte tope (90)
+B1,nominal,87,18000.0,18,horizonte tope (90)
+B1,nominal,88,18000.0,18,horizonte tope (90)
+B1,nominal,89,18000.0,18,horizonte tope (90)
+B1,nominal,90,18000.0,18,horizonte tope (90)
+A0_T2,oracle,16,15865.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,17,17038.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,18,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,19,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,20,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,21,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,22,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,23,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,24,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,25,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,26,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,27,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,28,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,29,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,30,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,31,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,32,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,33,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,34,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,35,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,36,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,37,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,38,18000.0,38,refugios alcanzados por el fuego
+A0_T2,oracle,38,18000.0,38,refugios alcanzados por el fuego
+A0_T2,nominal,16,15865.0,89,horizonte tope (90)
+A0_T2,nominal,17,17038.0,89,horizonte tope (90)
+A0_T2,nominal,18,18000.0,89,horizonte tope (90)
+A0_T2,nominal,19,18000.0,89,horizonte tope (90)
+A0_T2,nominal,20,18000.0,89,horizonte tope (90)
+A0_T2,nominal,21,18000.0,89,horizonte tope (90)
+A0_T2,nominal,22,18000.0,89,horizonte tope (90)
+A0_T2,nominal,23,18000.0,89,horizonte tope (90)
+A0_T2,nominal,24,18000.0,89,horizonte tope (90)
+A0_T2,nominal,25,18000.0,89,horizonte tope (90)
+A0_T2,nominal,26,18000.0,89,horizonte tope (90)
+A0_T2,nominal,27,18000.0,89,horizonte tope (90)
+A0_T2,nominal,28,18000.0,89,horizonte tope (90)
+A0_T2,nominal,29,18000.0,89,horizonte tope (90)
+A0_T2,nominal,30,18000.0,89,horizonte tope (90)
+A0_T2,nominal,31,18000.0,89,horizonte tope (90)
+A0_T2,nominal,32,18000.0,89,horizonte tope (90)
+A0_T2,nominal,33,18000.0,89,horizonte tope (90)
+A0_T2,nominal,34,18000.0,89,horizonte tope (90)
+A0_T2,nominal,35,18000.0,89,horizonte tope (90)
+A0_T2,nominal,36,18000.0,89,horizonte tope (90)
+A0_T2,nominal,37,18000.0,89,horizonte tope (90)
+A0_T2,nominal,38,18000.0,89,horizonte tope (90)
+A0_T2,nominal,39,18000.0,89,horizonte tope (90)
+A0_T2,nominal,40,18000.0,89,horizonte tope (90)
+A0_T2,nominal,41,18000.0,89,horizonte tope (90)
+A0_T2,nominal,42,18000.0,89,horizonte tope (90)
+A0_T2,nominal,43,18000.0,89,horizonte tope (90)
+A0_T2,nominal,44,18000.0,89,horizonte tope (90)
+A0_T2,nominal,45,18000.0,89,horizonte tope (90)
+A0_T2,nominal,46,18000.0,89,horizonte tope (90)
+A0_T2,nominal,47,18000.0,89,horizonte tope (90)
+A0_T2,nominal,48,18000.0,89,horizonte tope (90)
+A0_T2,nominal,49,18000.0,89,horizonte tope (90)
+A0_T2,nominal,50,18000.0,89,horizonte tope (90)
+A0_T2,nominal,51,18000.0,89,horizonte tope (90)
+A0_T2,nominal,52,18000.0,89,horizonte tope (90)
+A0_T2,nominal,53,18000.0,89,horizonte tope (90)
+A0_T2,nominal,54,18000.0,89,horizonte tope (90)
+A0_T2,nominal,55,18000.0,89,horizonte tope (90)
+A0_T2,nominal,56,18000.0,89,horizonte tope (90)
+A0_T2,nominal,57,18000.0,89,horizonte tope (90)
+A0_T2,nominal,58,18000.0,89,horizonte tope (90)
+A0_T2,nominal,59,18000.0,89,horizonte tope (90)
+A0_T2,nominal,60,18000.0,89,horizonte tope (90)
+A0_T2,nominal,61,18000.0,89,horizonte tope (90)
+A0_T2,nominal,62,18000.0,89,horizonte tope (90)
+A0_T2,nominal,63,18000.0,89,horizonte tope (90)
+A0_T2,nominal,64,18000.0,89,horizonte tope (90)
+A0_T2,nominal,65,18000.0,89,horizonte tope (90)
+A0_T2,nominal,66,18000.0,89,horizonte tope (90)
+A0_T2,nominal,67,18000.0,89,horizonte tope (90)
+A0_T2,nominal,68,18000.0,89,horizonte tope (90)
+A0_T2,nominal,69,18000.0,89,horizonte tope (90)
+A0_T2,nominal,70,18000.0,89,horizonte tope (90)
+A0_T2,nominal,71,18000.0,89,horizonte tope (90)
+A0_T2,nominal,72,18000.0,89,horizonte tope (90)
+A0_T2,nominal,73,18000.0,89,horizonte tope (90)
+A0_T2,nominal,74,18000.0,89,horizonte tope (90)
+A0_T2,nominal,75,18000.0,89,horizonte tope (90)
+A0_T2,nominal,76,18000.0,89,horizonte tope (90)
+A0_T2,nominal,77,18000.0,89,horizonte tope (90)
+A0_T2,nominal,78,18000.0,89,horizonte tope (90)
+A0_T2,nominal,79,18000.0,89,horizonte tope (90)
+A0_T2,nominal,80,18000.0,89,horizonte tope (90)
+A0_T2,nominal,81,18000.0,89,horizonte tope (90)
+A0_T2,nominal,82,18000.0,89,horizonte tope (90)
+A0_T2,nominal,83,18000.0,89,horizonte tope (90)
+A0_T2,nominal,84,18000.0,89,horizonte tope (90)
+A0_T2,nominal,85,18000.0,89,horizonte tope (90)
+A0_T2,nominal,86,18000.0,89,horizonte tope (90)
+A0_T2,nominal,87,18000.0,89,horizonte tope (90)
+A0_T2,nominal,88,18000.0,89,horizonte tope (90)
+A0_T2,nominal,89,18000.0,89,horizonte tope (90)
+A0_T2,nominal,90,18000.0,89,horizonte tope (90)
+B0_T2,oracle,16,15865.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,17,17038.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,18,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,19,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,20,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,21,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,22,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,23,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,24,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,25,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,26,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,27,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,28,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,29,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,30,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,31,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,32,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,33,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,34,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,35,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,36,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,37,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,38,18000.0,38,refugios alcanzados por el fuego
+B0_T2,oracle,38,18000.0,38,refugios alcanzados por el fuego
+B0_T2,nominal,16,15865.0,89,horizonte tope (90)
+B0_T2,nominal,17,17038.0,89,horizonte tope (90)
+B0_T2,nominal,18,18000.0,89,horizonte tope (90)
+B0_T2,nominal,19,18000.0,89,horizonte tope (90)
+B0_T2,nominal,20,18000.0,89,horizonte tope (90)
+B0_T2,nominal,21,18000.0,89,horizonte tope (90)
+B0_T2,nominal,22,18000.0,89,horizonte tope (90)
+B0_T2,nominal,23,18000.0,89,horizonte tope (90)
+B0_T2,nominal,24,18000.0,89,horizonte tope (90)
+B0_T2,nominal,25,18000.0,89,horizonte tope (90)
+B0_T2,nominal,26,18000.0,89,horizonte tope (90)
+B0_T2,nominal,27,18000.0,89,horizonte tope (90)
+B0_T2,nominal,28,18000.0,89,horizonte tope (90)
+B0_T2,nominal,29,18000.0,89,horizonte tope (90)
+B0_T2,nominal,30,18000.0,89,horizonte tope (90)
+B0_T2,nominal,31,18000.0,89,horizonte tope (90)
+B0_T2,nominal,32,18000.0,89,horizonte tope (90)
+B0_T2,nominal,33,18000.0,89,horizonte tope (90)
+B0_T2,nominal,34,18000.0,89,horizonte tope (90)
+B0_T2,nominal,35,18000.0,89,horizonte tope (90)
+B0_T2,nominal,36,18000.0,89,horizonte tope (90)
+B0_T2,nominal,37,18000.0,89,horizonte tope (90)
+B0_T2,nominal,38,18000.0,89,horizonte tope (90)
+B0_T2,nominal,39,18000.0,89,horizonte tope (90)
+B0_T2,nominal,40,18000.0,89,horizonte tope (90)
+B0_T2,nominal,41,18000.0,89,horizonte tope (90)
+B0_T2,nominal,42,18000.0,89,horizonte tope (90)
+B0_T2,nominal,43,18000.0,89,horizonte tope (90)
+B0_T2,nominal,44,18000.0,89,horizonte tope (90)
+B0_T2,nominal,45,18000.0,89,horizonte tope (90)
+B0_T2,nominal,46,18000.0,89,horizonte tope (90)
+B0_T2,nominal,47,18000.0,89,horizonte tope (90)
+B0_T2,nominal,48,18000.0,89,horizonte tope (90)
+B0_T2,nominal,49,18000.0,89,horizonte tope (90)
+B0_T2,nominal,50,18000.0,89,horizonte tope (90)
+B0_T2,nominal,51,18000.0,89,horizonte tope (90)
+B0_T2,nominal,52,18000.0,89,horizonte tope (90)
+B0_T2,nominal,53,18000.0,89,horizonte tope (90)
+B0_T2,nominal,54,18000.0,89,horizonte tope (90)
+B0_T2,nominal,55,18000.0,89,horizonte tope (90)
+B0_T2,nominal,56,18000.0,89,horizonte tope (90)
+B0_T2,nominal,57,18000.0,89,horizonte tope (90)
+B0_T2,nominal,58,18000.0,89,horizonte tope (90)
+B0_T2,nominal,59,18000.0,89,horizonte tope (90)
+B0_T2,nominal,60,18000.0,89,horizonte tope (90)
+B0_T2,nominal,61,18000.0,89,horizonte tope (90)
+B0_T2,nominal,62,18000.0,89,horizonte tope (90)
+B0_T2,nominal,63,18000.0,89,horizonte tope (90)
+B0_T2,nominal,64,18000.0,89,horizonte tope (90)
+B0_T2,nominal,65,18000.0,89,horizonte tope (90)
+B0_T2,nominal,66,18000.0,89,horizonte tope (90)
+B0_T2,nominal,67,18000.0,89,horizonte tope (90)
+B0_T2,nominal,68,18000.0,89,horizonte tope (90)
+B0_T2,nominal,69,18000.0,89,horizonte tope (90)
+B0_T2,nominal,70,18000.0,89,horizonte tope (90)
+B0_T2,nominal,71,18000.0,89,horizonte tope (90)
+B0_T2,nominal,72,18000.0,89,horizonte tope (90)
+B0_T2,nominal,73,18000.0,89,horizonte tope (90)
+B0_T2,nominal,74,18000.0,89,horizonte tope (90)
+B0_T2,nominal,75,18000.0,89,horizonte tope (90)
+B0_T2,nominal,76,18000.0,89,horizonte tope (90)
+B0_T2,nominal,77,18000.0,89,horizonte tope (90)
+B0_T2,nominal,78,18000.0,89,horizonte tope (90)
+B0_T2,nominal,79,18000.0,89,horizonte tope (90)
+B0_T2,nominal,80,18000.0,89,horizonte tope (90)
+B0_T2,nominal,81,18000.0,89,horizonte tope (90)
+B0_T2,nominal,82,18000.0,89,horizonte tope (90)
+B0_T2,nominal,83,18000.0,89,horizonte tope (90)
+B0_T2,nominal,84,18000.0,89,horizonte tope (90)
+B0_T2,nominal,85,18000.0,89,horizonte tope (90)
+B0_T2,nominal,86,18000.0,89,horizonte tope (90)
+B0_T2,nominal,87,18000.0,89,horizonte tope (90)
+B0_T2,nominal,88,18000.0,89,horizonte tope (90)
+B0_T2,nominal,89,18000.0,89,horizonte tope (90)
+B0_T2,nominal,90,18000.0,89,horizonte tope (90)

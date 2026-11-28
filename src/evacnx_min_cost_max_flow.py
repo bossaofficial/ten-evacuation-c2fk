@@ -954,6 +954,11 @@ def color_max_flow(graph, flow_dict):
                     
     return graph
 
+# Registro de la expansion del horizonte: una entrada por llamada a det_num_int,
+# con la lista de (T, flujo maximo) evaluados. Lo usan los notebooks para graficar M*(T).
+HORIZON_LOG = []
+
+
 def det_num_int(G, pop, fire_orig_radii=None, grid_fire_polygons=None, **kwargs):
     '''
     Parameters:
@@ -984,6 +989,13 @@ def det_num_int(G, pop, fire_orig_radii=None, grid_fire_polygons=None, **kwargs)
     lb_percent = kwargs.get('lb_percent', 0.2)
     safe_est = kwargs.get('safe_est', True)
     must_pass = kwargs.get("must_pass", None)  # ej: {"source": 280, "via": 50}
+    # min_horizon=True: si no se logra evacuar a toda la poblacion, devolver la
+    # solucion del MENOR horizonte T que alcanza el maximo flujo observado, en vez
+    # de la del horizonte tope.
+    min_horizon = kwargs.get("min_horizon", False)
+    best = None  # (T, flow_value, flow_dict, s_t_ten) del menor T con el mayor flujo
+    _log = {"min_horizon": min_horizon, "history": [], "T_final": None, "stop": None}
+    HORIZON_LOG.append(_log)
 
 
     dem_nodes =[x for x,y in G.nodes(data=True) if y['sup_dem'] < 0]
@@ -1132,6 +1144,8 @@ def det_num_int(G, pop, fire_orig_radii=None, grid_fire_polygons=None, **kwargs)
                     verbose=output
                 )
             flow_value, flow_dict = nx.maximum_flow(s_t_ten.copy(), 0, max(list(s_t_ten.copy().nodes)),capacity = 'upper',flow_func = shortest_augmenting_path)
+            _log["history"].append((T, float(flow_value)))
+            _log["stop"] = "refugios alcanzados por el fuego"
             break;
         ###
         else:
@@ -1163,9 +1177,15 @@ def det_num_int(G, pop, fire_orig_radii=None, grid_fire_polygons=None, **kwargs)
                 print(f'Time to solve max-flow: {end-start} seconds')
                 print('----------------------------------------------------------------------')
 
+            _log["history"].append((T, float(flow_value)))
+            # guarda la solucion solo si el flujo aumenta estrictamente
+            if min_horizon and (best is None or flow_value > best[1]):
+                best = (T, flow_value, flow_dict, s_t_ten.copy())
+
             # Hard cap: maximum count of evacuation periods = 90.
             if T >= 90:
                 print('Maximum time horizon (90) reached')
+                _log["stop"] = "horizonte tope (90)"
                 break;
 
             prev_ten = ten.copy()
@@ -1176,6 +1196,19 @@ def det_num_int(G, pop, fire_orig_radii=None, grid_fire_polygons=None, **kwargs)
         ints = T
     else:
         ints = T - step_size
+
+    # Criterio de horizonte minimo: si no se evacua a toda la poblacion, se devuelve el menor T
+    # que alcanza el flujo maximo observado. Aplica tambien cuando la expansion se detuvo
+    # porque el fuego alcanzo los refugios (unsafe): la solucion guardada sigue siendo valida.
+    if min_horizon and best is not None and flow_value < pop and best[1] >= flow_value and best[0] < ints:
+        T_best, flow_value, flow_dict, s_t_ten = best
+        ints = T_best
+        if output:
+            print(f'min_horizon: se usa T = {T_best} (menor T con flujo maximo {flow_value})')
+    if _log["stop"] is None:
+        _log["stop"] = "evacuacion completa"
+    _log["T_final"] = ints
+    _log["flow_final"] = float(flow_value)
 
     if output:
         print('Construct Evacuated flow Expanded Network')
@@ -1227,8 +1260,15 @@ def update_ten(full_ten, G, removed_nodes_mat, edge_dist_mat, time_int_update, T
     old_start_nodes = np.array(range((len(orig_nodes)*time_int_update)+1))
     t = max(list(full_ten_copy.nodes))
 
+    # El flujo que entra al super-sumidero antes de t* ya llego al refugio y no se
+    # hereda como oferta (relevante cuando flow_dict es el plan refinado por la Fase 2,
+    # cuyos arribos entran al sumidero en su capa real y no en la capa T-1).
+    _int_keys = [k for k in flow_dict if isinstance(k, (int, np.integer))]
+    sink_flow = max(_int_keys) if _int_keys else None
     for i in flow_dict:
         for j in flow_dict[i]:
+            if j == sink_flow or j not in full_ten_copy:
+                continue
             if (i in old_start_nodes) and (j not in old_start_nodes) and (flow_dict[i][j] > 0):
                 full_ten_copy._node[j]['sup_dem'] += flow_dict[i][j]
         

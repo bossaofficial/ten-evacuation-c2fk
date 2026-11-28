@@ -1,0 +1,63 @@
+{
+ "T_CAMBIO": 12,
+ "T_STAR_FIJO": 14,
+ "POP": 20000,
+ "TIME_INT_LEN": 4,
+ "PESOS_FASE2": {
+  "arrival_time": 2.0,
+  "steps": 1.0,
+  "wait": 0.5,
+  "cost_scale": 2
+ },
+ "VARIANTES": {
+  "A0": {
+   "etiqueta": "A0 · Horizonte tope, sin Fase 2",
+   "min_horizon": false,
+   "fase2": false
+  },
+  "A1": {
+   "etiqueta": "A1 · Horizonte mínimo, sin Fase 2",
+   "min_horizon": true,
+   "fase2": false
+  },
+  "B0": {
+   "etiqueta": "B0 · Horizonte tope + Fase 2",
+   "min_horizon": false,
+   "fase2": true
+  },
+  "B1": {
+   "etiqueta": "B1 · Horizonte mínimo + Fase 2",
+   "min_horizon": true,
+   "fase2": true
+  },
+  "A0_T2": {
+   "etiqueta": "A0 · Horizonte tope, sin Fase 2 (t* = T/2)",
+   "min_horizon": false,
+   "fase2": false
+  },
+  "B0_T2": {
+   "etiqueta": "B0 · Horizonte tope + Fase 2 (t* = T/2)",
+   "min_horizon": false,
+   "fase2": true
+  }
+ },
+ "grafo": {
+  "nodos": 395,
+  "arcos": 461
+ },
+ "origenes": [
+  0,
+  2,
+  35,
+  37,
+  49,
+  203,
+  214,
+  233,
+  259,
+  280
+ ],
+ "refugios": [
+  47
+ ]
+}

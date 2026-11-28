@@ -72,3 +72,6 @@ data/fire_outputs/local_*/
 # --- Logs ---
 *.log
 logs/
+
+# --- Animation frames (the HTML players embed them) ---
+resultados/animaciones/cuadros_*/
